@@ -1,1 +1,2 @@
-print('Hello Git e Vs Code')
+menssagem ="Oi!" 
+print(menssagem)
